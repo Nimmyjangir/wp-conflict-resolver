@@ -1,0 +1,74 @@
+/* Main Dashboard Styles */
+.wcr-dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.wcr-stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.wcr-stat-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 15px;
+    text-align: center;
+}
+
+.wcr-stat-card h3 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #646970;
+}
+
+.wcr-stat-value {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.wcr-scan-container {
+    margin: 30px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Results Grid */
+.wcr-results-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.wcr-conflicts-list, .wcr-conflict-details {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 15px;
+}
+
+/* Severity Indicators */
+.wcr-severity-1 { color: #4ab866; } /* Low */
+.wcr-severity-2 { color: #dba617; } /* Medium */
+.wcr-severity-3 { color: #d63638; } /* High */
+
+/* Premium Notice */
+.wcr-upgrade-notice {
+    background: #f0f6fc;
+    border-left: 4px solid #72aee6;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .wcr-results-grid {
+        grid-template-columns: 1fr;
+    }
+}
